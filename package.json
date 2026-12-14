@@ -43,7 +43,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@opencode/plugin": "2.4.3",
+    "@opencode/plugin": "2.4.5",
     "@types/node": "26.6.11",
     "typescript": "7.0.2"
   }
